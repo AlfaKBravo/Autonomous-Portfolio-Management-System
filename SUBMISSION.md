@@ -1,9 +1,9 @@
 # Problem 5 – Autonomous Portfolio Management System
 
-**Candidate Name:** [FULL NAME]
-**Institution & Roll Identifier:** [COLLEGE | ROLL NUMBER]
-**GitHub Repository Link:** [https://github.com/USER/REPO]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** Akshaj Kumar Bhardwaj
+**Institution & Roll Identifier:** VIT-AP University | 23BCE8277
+**GitHub Repository Link:** https://github.com/AlfaKBravo/Autonomous-Portfolio-Management-System
+**Target Commit Hash:** cdc7fdc
 
 ## 1. Problem Definition
 Manage 50 client accounts for a simulated two years (504 trading days) with cooperating agents, with **zero compliance breaches and zero unsuitable trades**, while client circumstances change (KYC downgrades, new restrictions, withdrawals, deposits) and markets crash. The problem is *guaranteeing* no trade or drift can violate a mandate.
